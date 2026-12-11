@@ -7,7 +7,7 @@ export const PROVERXL_VIDEO_DATA = {
   intro: "Welcome to our comprehensive unboxing and assembly of the Genmitsu PROVerXL 4030S CNC Router Kit! 🛠️ In this video, we take you through the entire process step-by-step: from the heavy, securely packed box to the impressive first test where we carve a beautiful 3D chameleon out of wood.",
   body: "The PROVerXL 4030S immediately stands out with its robust blue anodized aluminum parts and the convenient, partly pre-assembled base. Whether you are a beginner in the CNC world or an experienced maker, this machine offers unprecedented precision and stability for all your woodworking and DIY projects. Watch how easy the installation is and be amazed by the fantastic details of the final result! 🦎✨",
   officialUrl: "https://www.sainsmart.com/products/proverxl-4030s?_gl=1*1qkeulm*_up*MQ..*_gs*MQ..&gclid=Cj0KCQjw8JPVBhD-ARIsAO691sHZmy_BU4FLAEubmUWX9Vzqy7klcQY-MiHMArAIM4Z5BdNGpU_98TYaAip1EALw_wcB&gbraid=0AAAAADMWa4LtDZAS1VVmK1aPlphllf_WX",
-  laserhuisUrl: "https://www.laserhuis.com",
+  laserhuisUrl: "https://laserhuis.com",
   chapters: [
     { time: "0:00", seconds: 0, title: "Introduction & Unboxing of the PROVerXL 4030S" },
     { time: "0:38", seconds: 38, title: "What's in the box? (Parts & Accessories)" },

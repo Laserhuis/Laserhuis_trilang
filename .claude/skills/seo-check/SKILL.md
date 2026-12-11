@@ -13,7 +13,7 @@ The full audit and priorities are in `docs/SEO-AUDIT.md`.
 ## 1. Live site, as Googlebot
 
 ```bash
-B="https://www.laserhuis.com"; UA="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+B="https://laserhuis.com"; UA="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
 for u in / /tutorials /materials /reviews /gallery /videos /compare /reviews/xtool-d1-pro-20w /does-not-exist /og-image.jpg /logo.png /sitemap.xml /robots.txt; do
   printf "%-32s " "$u"; curl -s -o /tmp/p.html -w "%{http_code} %{content_type} " -A "$UA" "$B$u"
   grep -o '<title>[^<]*\|rel="canonical" href="[^"]*"' /tmp/p.html | tr '\n' ' ' | cut -c1-140; echo

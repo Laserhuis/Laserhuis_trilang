@@ -53,15 +53,15 @@ export default function FiberLaserHub() {
     "author": {
       "@type": "Organization",
       "name": "Laserhuis Technical Lab",
-      "url": "https://www.laserhuis.com"
+      "url": "https://laserhuis.com"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Laserhuis",
-      "url": "https://www.laserhuis.com",
-      "logo": "https://www.laserhuis.com/logo.png"
+      "url": "https://laserhuis.com",
+      "logo": "https://laserhuis.com/logo.png"
     },
-    "mainEntityOfPage": "https://www.laserhuis.com/fiber-laser",
+    "mainEntityOfPage": "https://laserhuis.com/fiber-laser",
     "about": [
       { "@type": "Thing", "name": "Fiber Laser Engraving" },
       { "@type": "Thing", "name": "MOPA Laser Color Marking" },
@@ -78,13 +78,13 @@ export default function FiberLaserHub() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.laserhuis.com"
+        "item": "https://laserhuis.com"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Fiber Laser Hub",
-        "item": "https://www.laserhuis.com/fiber-laser"
+        "item": "https://laserhuis.com/fiber-laser"
       }
     ]
   };
